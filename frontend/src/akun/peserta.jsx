@@ -485,6 +485,14 @@ export default function Peserta() {
     },
   ];
 
+  // ===============================
+  // Pembahasan Tryout LENGKAP (pembahasan1.pdf – pembahasan11.pdf)
+  // ===============================
+  const pembahasanList = Array.from({ length: 11 }, (_, i) => ({
+    judul: `Pembahasan Tryout ${i + 1}`,
+    file: `/pdf/pembahasan${i + 1}.pdf`,
+  }));
+
   return (
     <>
       <style>{`
@@ -1859,6 +1867,45 @@ export default function Peserta() {
                   {materiPdfList.map((m, idx) => (
                     <div className="materi-card" key={idx}>
                       <div className="materi-icon">📕</div>
+                      <div className="materi-info">
+                        <h4 title={m.judul}>
+                          {idx + 1}. {m.judul}
+                        </h4>
+                        <div className="materi-actions">
+                          <button
+                            className="btn-materi-view"
+                            onClick={() => openPembahasan(m.file, m.judul)}
+                          >
+                            👁 Lihat
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* PEMBAHASAN TRYOUT LENGKAP - pembahasan1.pdf … pembahasan11.pdf */}
+              <div className="materi-section">
+                <div className="materi-header">
+                  <div>
+                    <h2>📘 Pembahasan Tryout LENGKAP</h2>
+                    <p>
+                      Kumpulan file pembahasan untuk paket tryout LENGKAP yang
+                      tersimpan di folder <code>public/pdf</code> (dari{" "}
+                      pembahasan1.pdf sampai pembahasan11.pdf). Klik untuk
+                      membaca langsung.
+                    </p>
+                  </div>
+                  <span className="materi-count">
+                    📄 {pembahasanList.length} File
+                  </span>
+                </div>
+                <div className="materi-divider"></div>
+                <div className="materi-grid">
+                  {pembahasanList.map((m, idx) => (
+                    <div className="materi-card" key={idx}>
+                      <div className="materi-icon">📘</div>
                       <div className="materi-info">
                         <h4 title={m.judul}>
                           {idx + 1}. {m.judul}
