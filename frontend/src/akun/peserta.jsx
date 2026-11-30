@@ -22,6 +22,8 @@ export default function Peserta() {
   const [viewerError, setViewerError] = useState(null);
   const viewerBoxRef = useRef(null);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [showMateri, setShowMateri] = useState(false);
+  const [showPembahasan, setShowPembahasan] = useState(false);
 
   useEffect(() => {
     fetchRiwayat();
@@ -1692,6 +1694,27 @@ export default function Peserta() {
           box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
         }
 
+        .btn-materi-toggle {
+          margin: 8px 0 4px 0;
+          padding: 10px 20px;
+          border-radius: 12px;
+          font-size: 14px;
+          font-weight: 700;
+          cursor: pointer;
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          transition: all 0.2s ease;
+          border: 1px solid #dbeafe;
+          background: #eff6ff;
+          color: #2563EB;
+        }
+
+        .btn-materi-toggle:hover {
+          background: #dbeafe;
+          transform: translateY(-1px);
+        }
+
         /* ----- RESPONSIVE ----- */
         @media (max-width: 1024px) {
           .materi-grid {
@@ -1853,36 +1876,44 @@ export default function Peserta() {
                   <div>
                     <h2>📚 Materi PDF</h2>
                     <p>
-                      Kumpulan 15 materi regulasi & referensi dari folder{" "}
-                      <code>public/pdf</code> (di luar file pembahasan
-                      bernomor). Klik untuk membaca langsung.
+                      Kumpulan 15 materi regulasi & referensi dari folder.
                     </p>
                   </div>
                   <span className="materi-count">
                     📄 {materiPdfList.length} File
                   </span>
                 </div>
-                <div className="materi-divider"></div>
-                <div className="materi-grid">
-                  {materiPdfList.map((m, idx) => (
-                    <div className="materi-card" key={idx}>
-                      <div className="materi-icon">📕</div>
-                      <div className="materi-info">
-                        <h4 title={m.judul}>
-                          {idx + 1}. {m.judul}
-                        </h4>
-                        <div className="materi-actions">
-                          <button
-                            className="btn-materi-view"
-                            onClick={() => openPembahasan(m.file, m.judul)}
-                          >
-                            👁 Lihat
-                          </button>
+                <button
+                  className="btn-materi-toggle"
+                  onClick={() => setShowMateri(!showMateri)}
+                >
+                  {showMateri ? "🔽 Tutup Materi PDF" : "🔼 Lihat Materi PDF (15 file)"}
+                </button>
+                {showMateri && (
+                  <>
+                    <div className="materi-divider"></div>
+                    <div className="materi-grid">
+                      {materiPdfList.map((m, idx) => (
+                        <div className="materi-card" key={idx}>
+                          <div className="materi-icon">📕</div>
+                          <div className="materi-info">
+                            <h4 title={m.judul}>
+                              {idx + 1}. {m.judul}
+                            </h4>
+                            <div className="materi-actions">
+                              <button
+                                className="btn-materi-view"
+                                onClick={() => openPembahasan(m.file, m.judul)}
+                              >
+                                👁 Lihat
+                              </button>
+                            </div>
+                          </div>
                         </div>
-                      </div>
+                      ))}
                     </div>
-                  ))}
-                </div>
+                  </>
+                )}
               </div>
 
               {/* PEMBAHASAN TRYOUT LENGKAP - pembahasan1.pdf … pembahasan11.pdf */}
@@ -1891,37 +1922,44 @@ export default function Peserta() {
                   <div>
                     <h2>📘 Pembahasan Tryout LENGKAP</h2>
                     <p>
-                      Kumpulan file pembahasan untuk paket tryout LENGKAP yang
-                      tersimpan di folder <code>public/pdf</code> (dari{" "}
-                      pembahasan1.pdf sampai pembahasan11.pdf). Klik untuk
-                      membaca langsung.
+                      Kumpulan file pembahasan untuk paket tryout LENGKAP.
                     </p>
                   </div>
                   <span className="materi-count">
                     📄 {pembahasanList.length} File
                   </span>
                 </div>
-                <div className="materi-divider"></div>
-                <div className="materi-grid">
-                  {pembahasanList.map((m, idx) => (
-                    <div className="materi-card" key={idx}>
-                      <div className="materi-icon">📘</div>
-                      <div className="materi-info">
-                        <h4 title={m.judul}>
-                          {idx + 1}. {m.judul}
-                        </h4>
-                        <div className="materi-actions">
-                          <button
-                            className="btn-materi-view"
-                            onClick={() => openPembahasan(m.file, m.judul)}
-                          >
-                            👁 Lihat
-                          </button>
+                <button
+                  className="btn-materi-toggle"
+                  onClick={() => setShowPembahasan(!showPembahasan)}
+                >
+                  {showPembahasan ? "🔽 Tutup Pembahasan Tryout" : "🔼 Lihat Pembahasan Tryout (11 file)"}
+                </button>
+                {showPembahasan && (
+                  <>
+                    <div className="materi-divider"></div>
+                    <div className="materi-grid">
+                      {pembahasanList.map((m, idx) => (
+                        <div className="materi-card" key={idx}>
+                          <div className="materi-icon">📘</div>
+                          <div className="materi-info">
+                            <h4 title={m.judul}>
+                              {idx + 1}. {m.judul}
+                            </h4>
+                            <div className="materi-actions">
+                              <button
+                                className="btn-materi-view"
+                                onClick={() => openPembahasan(m.file, m.judul)}
+                              >
+                                👁 Lihat
+                              </button>
+                            </div>
+                          </div>
                         </div>
-                      </div>
+                      ))}
                     </div>
-                  ))}
-                </div>
+                  </>
+                )}
               </div>
 
               {/* HERO TITLE - Di bawah profile */}
