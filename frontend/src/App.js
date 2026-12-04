@@ -35,7 +35,6 @@ import BASARNAS7 from "./daftartryout/BASARNAS/basarnas7";
 import TIU from "./daftartryout/TIU/tiu1";
 import Admin from "./akun/admin";
 import Peserta from "./akun/peserta";
-import TIU from "./daftartryout/TIU/tiu";
 import TWK from "./daftartryout/TWK/twk";
 import TKP from "./daftartryout/TKP/tkp";
 import SIMULASI from "./daftartryout/TWK/simulasi";
@@ -247,7 +246,7 @@ function AppContent({ isLoggedIn, setIsLoggedIn }) {
         />
         <Route
           path="/tiu1"
-          element={isLoggedIn ? <TIU1 /> : <Navigate to="/login" replace />}
+          element={isLoggedIn ? <TIU /> : <Navigate to="/login" replace />}
         />
         <Route
           path="/basarnas1"
