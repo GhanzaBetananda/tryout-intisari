@@ -33,6 +33,7 @@ import BASARNAS5 from "./daftartryout/BASARNAS/basarnas5";
 import BASARNAS6 from "./daftartryout/BASARNAS/basarnas6";
 import BASARNAS7 from "./daftartryout/BASARNAS/basarnas7";
 import TIU from "./daftartryout/TIU/tiu1";
+import TIU2 from "./daftartryout/TIU/tiu2";
 import Admin from "./akun/admin";
 import Peserta from "./akun/peserta";
 import TWK from "./daftartryout/TWK/twk";
@@ -134,6 +135,7 @@ function AppContent({ isLoggedIn, setIsLoggedIn }) {
     "/basarnas6",
     "/basarnas7",
     "/tiu1",
+    "/tiu2",
     "/TIU",
     "/TWK",
     "/TKP",
@@ -247,6 +249,10 @@ function AppContent({ isLoggedIn, setIsLoggedIn }) {
         <Route
           path="/tiu1"
           element={isLoggedIn ? <TIU /> : <Navigate to="/login" replace />}
+        />
+        <Route
+          path="/tiu2"
+          element={isLoggedIn ? <TIU2 /> : <Navigate to="/login" replace />}
         />
         <Route
           path="/basarnas1"
