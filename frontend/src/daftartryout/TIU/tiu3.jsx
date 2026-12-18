@@ -1358,13 +1358,13 @@ const TIU3 = () => {
 
   const STORAGE_KEYS = useMemo(
     () => ({
-      ANSWERS: `tryout_${TRYOUT_ID}_answers_${userId}`,
-      TIME_LEFT: `tryout_${TRYOUT_ID}_time_left_${userId}`,
-      CURRENT_INDEX: `tryout_${TRYOUT_ID}_current_index_${userId}`,
-      IS_FINISHED: `tryout_${TRYOUT_ID}_is_finished_${userId}`,
-      ORDER: `tryout_${TRYOUT_ID}_order_${userId}`,
+      ANSWERS: `tryout_${TRYOUT_ID}_${DURASI_MENIT}m_answers_${userId}`,
+      TIME_LEFT: `tryout_${TRYOUT_ID}_${DURASI_MENIT}m_time_left_${userId}`,
+      CURRENT_INDEX: `tryout_${TRYOUT_ID}_${DURASI_MENIT}m_current_index_${userId}`,
+      IS_FINISHED: `tryout_${TRYOUT_ID}_${DURASI_MENIT}m_is_finished_${userId}`,
+      ORDER: `tryout_${TRYOUT_ID}_${DURASI_MENIT}m_order_${userId}`,
     }),
-    [userId],
+    [userId, DURASI_MENIT],
   );
 
   useEffect(() => {
