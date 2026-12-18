@@ -49,7 +49,7 @@ const soalTIU = [
       D: "295",
       E: "309",
     },
-    jawaban: "E",
+    jawaban: "D",
   },
   {
     id: 4,
@@ -67,7 +67,7 @@ const soalTIU = [
   {
     id: 5,
     section: "TIU",
-    soal: "67,682 − 32,322 = ....",
+    soal: "67,68² − 32,32² = ....",
     opsi: {
       A: "2.994",
       B: "3.536",
@@ -80,20 +80,20 @@ const soalTIU = [
   {
     id: 6,
     section: "TIU",
-    soal: "Hasil dari 122 + 3 × 79 − 56 = ....",
+    soal: "Hasil dari (1/2)² + 3 × 7/9 − 5/6 = ....",
     opsi: {
-      A: "512",
-      B: "712",
-      C: "1112",
-      D: "1112",
-      E: "1312",
+      A: "5/12",
+      B: "7/12",
+      C: "11/12",
+      D: "11/12",
+      E: "13/12",
     },
     jawaban: "C",
   },
   {
     id: 7,
     section: "TIU",
-    soal: "1623% dari 4.500 adalah ....",
+    soal: "16 2/3% dari 4.500 adalah ....",
     opsi: {
       A: "750",
       B: "705,33",
@@ -106,7 +106,7 @@ const soalTIU = [
   {
     id: 8,
     section: "TIU",
-    soal: "Hasil dari 5,6 : 410 + 16% × 5,12 = ....",
+    soal: "Hasil dari 5,6 : (4/10 + 16%) × 5,12 = ....",
     opsi: {
       A: "51,2",
       B: "51,8",
@@ -119,7 +119,7 @@ const soalTIU = [
   {
     id: 9,
     section: "TIU",
-    soal: "Hasil dari 1313% × 9 + 24% = ....",
+    gambar: "/tiu3/TIU3.09.png",
     opsi: {
       A: "1,20",
       B: "1,44",
@@ -127,12 +127,12 @@ const soalTIU = [
       D: "2,56",
       E: "4,00",
     },
-    jawaban: "B",
+    jawaban: "A",
   },
   {
     id: 10,
     section: "TIU",
-    soal: "Nilai dari 3333... = ....",
+    gambar: "/tiu3/TIU3.10.png",
     opsi: {
       A: "2",
       B: "3",
@@ -140,7 +140,7 @@ const soalTIU = [
       D: "9",
       E: "27",
     },
-    jawaban: "E",
+    jawaban: "B",
   },
   {
     id: 11,
@@ -210,7 +210,7 @@ const soalTIU = [
   {
     id: 16,
     section: "TIU",
-    soal: "Jika 64 + 64 + 64 + 64 + 64 + 64 = 2 × an, dengan a dan n bilangan bulat maka nilai a + n ....",
+    soal: "Jika 6⁴ + 6⁴ + 6⁴ + 6⁴ + 6⁴ + 6⁴ = (2 × a)ⁿ, dengan a dan n bilangan bulat maka nilai a + n ....",
     opsi: {
       A: "3",
       B: "4",
@@ -249,7 +249,7 @@ const soalTIU = [
   {
     id: 19,
     section: "TIU",
-    soal: "180 : 92 − 120 − 1012 = ...",
+    soal: "(180 : 9)² − (120 − 101)² = ...",
     opsi: {
       A: "29",
       B: "31",
@@ -257,12 +257,12 @@ const soalTIU = [
       D: "37",
       E: "39",
     },
-    jawaban: "C",
+    jawaban: "E",
   },
   {
     id: 20,
     section: "TIU",
-    soal: "6,6552 − 3,3452 + 756,2 = ...",
+    soal: "6,655² − 3,345² + 756,2 = ...",
     opsi: {
       A: "789,3",
       B: "679,3",
@@ -275,7 +275,7 @@ const soalTIU = [
   {
     id: 21,
     section: "TIU",
-    soal: "51% dari 576% dari 22576 = ...",
+    soal: "51% dari 576% dari 22/576 = ...",
     opsi: {
       A: "0,0221",
       B: "0,1122",
@@ -283,12 +283,12 @@ const soalTIU = [
       D: "4,2248",
       E: "45,162",
     },
-    jawaban: "E",
+    jawaban: "B",
   },
   {
     id: 22,
     section: "TIU",
-    soal: "6 × 312 − 201 − 142 = ...",
+    soal: "(6 × 31)² − (201 − 14)² = ...",
     opsi: {
       A: "373",
       B: "186",
@@ -296,7 +296,7 @@ const soalTIU = [
       D: "−186",
       E: "−373",
     },
-    jawaban: "B",
+    jawaban: "E",
   },
   {
     id: 23,
@@ -327,20 +327,20 @@ const soalTIU = [
   {
     id: 25,
     section: "TIU",
-    soal: "32 dari 23 + 27 adalah ....",
+    soal: "3/2 dari (2/3 + 2/7) adalah ....",
     opsi: {
-      A: "17",
-      B: "821",
-      C: "1021",
-      D: "137",
-      E: "167",
+      A: "1/7",
+      B: "8/21",
+      C: "10/21",
+      D: "13/21",
+      E: "16/21",
     },
     jawaban: "D",
   },
   {
     id: 26,
     section: "TIU",
-    soal: "18 + 13 dibagi 2724 adalah ....",
+    soal: "(1/8 + 1/3) dibagi 2 7/24 adalah ....",
     opsi: {
       A: "0,333",
       B: "0,125",
@@ -348,31 +348,31 @@ const soalTIU = [
       D: "0,2",
       E: "0,4",
     },
-    jawaban: "B",
+    jawaban: "D",
   },
   {
     id: 27,
     section: "TIU",
-    soal: "213 − 312 + 414 = ...",
+    soal: "2 1/3 − 3 1/2 + 4 1/4 = ...",
     opsi: {
-      A: "3112",
-      B: "2512",
-      C: "2712",
-      D: "4112",
-      E: "5512",
+      A: "3 1/12",
+      B: "2 5/12",
+      C: "2 7/12",
+      D: "4 1/2",
+      E: "5 5/12",
     },
     jawaban: "A",
   },
   {
     id: 28,
     section: "TIU",
-    soal: "54 + 313 ÷ 1011 ÷ 13 = ...",
+    soal: "5/4 + 3 1/3 ÷ 10/11 ÷ 1/3 = ...",
     opsi: {
-      A: "1214",
-      B: "1134",
-      C: "1234",
-      D: "1114",
-      E: "1312",
+      A: "12 1/4",
+      B: "11 3/4",
+      C: "12 3/4",
+      D: "11 1/4",
+      E: "13 1/2",
     },
     jawaban: "A",
   },
@@ -381,24 +381,24 @@ const soalTIU = [
     section: "TIU",
     soal: "Manakah nilai berikut yang terbesar?",
     opsi: {
-      A: "13 dari 24",
-      B: "27 dari 28",
-      C: "19 dari 72",
-      D: "14 dari 32",
-      E: "23 dari 15",
+      A: "1/3 dari 24",
+      B: "2/7 dari 28",
+      C: "1/9 dari 72",
+      D: "1/4 dari 32",
+      E: "2/3 dari 15",
     },
     jawaban: "E",
   },
   {
     id: 30,
     section: "TIU",
-    soal: "Nilai dari 16 + 16 ÷ 16 + 16 adalah ....",
+    soal: "Nilai dari 1/6 + (1/6 ÷ 1/6) + 1/6 adalah ....",
     opsi: {
-      A: "116",
-      B: "113",
-      C: "112",
-      D: "156",
-      E: "123",
+      A: "1 1/6",
+      B: "1 1/3",
+      C: "1 1/2",
+      D: "1 5/6",
+      E: "1 2/3",
     },
     jawaban: "B",
   },
@@ -418,7 +418,7 @@ const soalTIU = [
   {
     id: 32,
     section: "TIU",
-    soal: "6 × 23 × 32 = ....",
+    soal: "6 × 2³ × 3² = ....",
     opsi: {
       A: "36 × 9",
       B: "18 × 6 × 3",
@@ -478,7 +478,7 @@ const soalTIU = [
       D: "2p = 0",
       E: "2q = 0",
     },
-    jawaban: "D",
+    jawaban: "E",
   },
   {
     id: 37,
@@ -496,7 +496,7 @@ const soalTIU = [
   {
     id: 38,
     section: "TIU",
-    soal: "Jika a > b dan b = 36 maka a × b adalah ....",
+    soal: "Jika a > b dan b = √36 maka a × b adalah ....",
     opsi: {
       A: "> 36",
       B: "= 36",
@@ -574,7 +574,7 @@ const soalTIU = [
   {
     id: 44,
     section: "TIU",
-    soal: "Hasil dari penjumlahan: 113 + 123 + 133 + 143 + 153 + 163 adalah ....",
+    soal: "Hasil dari penjumlahan: 11³ + 12³ + 13³ + 14³ + 15³ + 16³ adalah ....",
     opsi: {
       A: "5.981",
       B: "8.965",
@@ -587,7 +587,7 @@ const soalTIU = [
   {
     id: 45,
     section: "TIU",
-    soal: "Diberikan x, y bilangan bulat positif. Jika x2 adalah bilangan antara 9 dan 49 dan y = 50%x maka 2y − 1 adalah ...",
+    soal: "Diberikan x, y bilangan bulat positif. Jika x² adalah bilangan antara 9 dan 49 dan y = 50%x maka 2y − 1 adalah ...",
     opsi: {
       A: "3 < 2y − 1 < 6",
       B: "2 < 2y − 1 < 4",
@@ -600,7 +600,7 @@ const soalTIU = [
   {
     id: 46,
     section: "TIU",
-    soal: "Hasil dari 0,1% × 0,2% × 0,3%0,4% × 0,5% = ....",
+    gambar: "/tiu3/TIU3.46.png",
     opsi: {
       A: "0,3",
       B: "0,03",
@@ -615,11 +615,11 @@ const soalTIU = [
     section: "TIU",
     soal: "Urutan bilangan dari terkecil hingga terbesar yang paling tepat adalah ...",
     opsi: {
-      A: "0.3; 34; 0.7; 89",
-      B: "0.3; 79; 0.7; 34",
-      C: "0.35; 34; 0.8; 79",
-      D: "0.35; 23; 0.8; 79",
-      E: "0.3; 35; 0.7; 34",
+      A: "0.3; 3/4; 0.7; 8/9",
+      B: "0.3; 7/9; 0.7; 3/4",
+      C: "0.35; 3/4; 0.8; 7/9",
+      D: "0.35; 2/3; 0.8; 7/9",
+      E: "0.3; 3/5; 0.7; 3/4",
     },
     jawaban: "E",
   },
@@ -628,36 +628,36 @@ const soalTIU = [
     section: "TIU",
     soal: "Bentuk pecahan dari 0,1111… + 0,4444… − 0,7777… adalah ....",
     opsi: {
-      A: "43",
-      B: "29",
-      C: "−43",
-      D: "−29",
-      E: "13",
+      A: "4/3",
+      B: "2/9",
+      C: "−4/3",
+      D: "−2/9",
+      E: "1/3",
     },
     jawaban: "D",
   },
   {
     id: 49,
     section: "TIU",
-    soal: "770 − 7700 − 77.000 − 770.000 = ....",
+    soal: "7/70 − 7/700 − 7/7000 − 7/70000 = ....",
     opsi: {
-      A: "6.12370.000",
-      B: "6.22370.000",
-      C: "6.23370.000",
-      D: "6.32370.000",
-      E: "6.33370.000",
+      A: "6.123/70.000",
+      B: "6.223/70.000",
+      C: "6.233/70.000",
+      D: "6.323/70.000",
+      E: "6.333/70.000",
     },
     jawaban: "B",
   },
   {
     id: 50,
     section: "TIU",
-    soal: "Jika 1a − 1b = 3 dan 1a2 − 1b2 = 27 maka nilai 1a + 1b adalah ...",
+    gambar: "/tiu3/TIU3.50.png",
     opsi: {
       A: "3",
       B: "6",
-      C: "23",
-      D: "16",
+      C: "2/3",
+      D: "1/6",
       E: "9",
     },
     jawaban: "E",
@@ -680,7 +680,7 @@ const soalTIU = [
   {
     id: 52,
     section: "TIU",
-    soal: "Jika a, b, c, d, e adalah bilangan bulat positif yang kurang dari 6 dengan a > b > c > d > e. Diketahui X = a + e2, sementara Y = c maka ....",
+    soal: "Jika a, b, c, d, e adalah bilangan bulat positif yang kurang dari 6 dengan a > b > c > d > e. Diketahui X = (a + e)/2, sementara Y = c maka ....",
     opsi: {
       A: "X < Y",
       B: "X = Y",
@@ -688,7 +688,7 @@ const soalTIU = [
       D: "2X = Y",
       E: "X = 2Y",
     },
-    jawaban: "E",
+    jawaban: "B",
   },
   {
     id: 53,
@@ -751,7 +751,7 @@ const soalTIU = [
       B: "2x − y > z",
       C: "2x < z",
       D: "x < z",
-      E: "x < 54z",
+      E: "x < 5/4 z",
     },
     jawaban: "E",
   },
@@ -760,18 +760,18 @@ const soalTIU = [
     section: "TIU",
     soal: "Jika a > 0 dan b < 0 maka ....",
     opsi: {
-      A: "ab = 0",
-      B: "ab < 0",
-      C: "ab > 0",
-      D: "ab ≤ 0",
-      E: "ab ≥ 0",
+      A: "a/b = 0",
+      B: "a/b < 0",
+      C: "a/b > 0",
+      D: "a/b ≤ 0",
+      E: "a/b ≥ 0",
     },
     jawaban: "B",
   },
   {
     id: 59,
     section: "TIU",
-    soal: "Jika 4p : 9p = 36 dan 23q = 62 maka ...",
+    gambar: "/tiu3/TIU3.59.png",
     opsi: {
       A: "p > q",
       B: "p = q",
@@ -779,12 +779,12 @@ const soalTIU = [
       D: "2p = q",
       E: "3q < p",
     },
-    jawaban: "A",
+    jawaban: "D",
   },
   {
     id: 60,
     section: "TIU",
-    soal: "Diketahui x bilangan asli, jika p = 4x2 + 4 dan q = (x − 1)(x + 1) maka ...",
+    soal: "Diketahui x bilangan asli, jika p = 4x² + 4 dan q = (x − 1)(x + 1) maka ...",
     opsi: {
       A: "p = q",
       B: "p > q",
@@ -797,7 +797,7 @@ const soalTIU = [
   {
     id: 61,
     section: "TIU",
-    soal: "Diketahui x, y, z bilangan positif. Jika x = 43 + 5y, y = 43, dan y = 16z maka pernyataan yang benar adalah ...",
+    soal: "Diketahui x, y, z bilangan positif. Jika x = 4³ + 5y, y = 4³, dan y = 1/6 z maka pernyataan yang benar adalah ...",
     opsi: {
       A: "z = x + y",
       B: "y = x + z",
@@ -810,7 +810,7 @@ const soalTIU = [
   {
     id: 62,
     section: "TIU",
-    soal: "Jika x adalah 25,25% dari 0,375 dan y adalah 58 dari 0,275 maka ...",
+    soal: "Jika x adalah 25,25% dari 0,375 dan y adalah 5/8 dari 0,275 maka ...",
     opsi: {
       A: "x = y",
       B: "x = 2y",
@@ -823,7 +823,7 @@ const soalTIU = [
   {
     id: 63,
     section: "TIU",
-    soal: "Diketahui A = 511 dari 55, B = 37 dari 84, dan C = 12 dari 122 maka pernyataan berikut yang benar adalah ...",
+    soal: "Diketahui A = 5/11 dari 55, B = 3/7 dari 84, dan C = 1/2 dari 122 maka pernyataan berikut yang benar adalah ...",
     opsi: {
       A: "A = B − C",
       B: "B = 2C − A",
@@ -836,7 +836,7 @@ const soalTIU = [
   {
     id: 64,
     section: "TIU",
-    soal: "Diketahui a, b bilangan bulat positif dengan a < b. Jika x = 1a − 1b dan y = 1a − 1 − 1b + 1 maka ...",
+    soal: "Diketahui a, b bilangan bulat positif dengan a < b. Jika x = 1/a − 1/b dan y = 1/(a − 1) − 1/(b + 1) maka ...",
     opsi: {
       A: "x < y",
       B: "x = y",
@@ -844,12 +844,12 @@ const soalTIU = [
       D: "x = 3y",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "B",
+    jawaban: "A",
   },
   {
     id: 65,
     section: "TIU",
-    soal: "Diketahui x, y > 1. Jika y = x − 5 maka ....",
+    soal: "Diketahui x, y > 1. Jika y = √x − 5 maka ....",
     opsi: {
       A: "x > y",
       B: "x < y",
@@ -875,7 +875,7 @@ const soalTIU = [
   {
     id: 67,
     section: "TIU",
-    soal: "Jika 4p2q − 3 = 2 dengan p dan q adalah bilangan asli maka ....",
+    soal: "Jika 4p/(2q − 3) = 2 dengan p dan q adalah bilangan asli maka ....",
     opsi: {
       A: "p < q",
       B: "p > q",
@@ -883,7 +883,7 @@ const soalTIU = [
       D: "p = 2q",
       E: "Hubungan p dan q tidak dapat ditentukan",
     },
-    jawaban: "E",
+    jawaban: "A",
   },
   {
     id: 68,
@@ -961,12 +961,12 @@ const soalTIU = [
       D: "x = y + 100.101",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "C",
+    jawaban: "B",
   },
   {
     id: 74,
     section: "TIU",
-    soal: "Jika a sembarang bilangan, x = 9−a2 + 6 dan y = −9a2 + 6 maka ...",
+    soal: "Jika a sembarang bilangan, x = 9(−a)² + 6 dan y = −9a² + 6 maka ...",
     opsi: {
       A: "x > y",
       B: "x < y",
@@ -979,7 +979,7 @@ const soalTIU = [
   {
     id: 75,
     section: "TIU",
-    soal: "Jika x = 15 − 17 dan y = 17 − 15 maka:",
+    soal: "Jika x = 1/5 − 1/7 dan y = 1/7 − 1/5 maka:",
     opsi: {
       A: "x > y",
       B: "x < y",
@@ -992,7 +992,7 @@ const soalTIU = [
   {
     id: 76,
     section: "TIU",
-    soal: "Jika x = −5, y = 5, a = x − y2 dan b = y − x2 maka ...",
+    soal: "Jika x = −5, y = 5, a = (x − y)² dan b = (y − x)² maka ...",
     opsi: {
       A: "a > b",
       B: "a < b",
@@ -1000,12 +1000,12 @@ const soalTIU = [
       D: "ab > b",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "B",
+    jawaban: "C",
   },
   {
     id: 77,
     section: "TIU",
-    soal: "Jika x2 − 16 = 0 dan y = 4 maka ...",
+    soal: "Jika x²  − 16 = 0 dan y = 4 maka ...",
     opsi: {
       A: "x > y",
       B: "x < y",
@@ -1013,7 +1013,7 @@ const soalTIU = [
       D: "2x > 2y",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "E",
+    jawaban: "D",
   },
   {
     id: 78,
@@ -1078,12 +1078,12 @@ const soalTIU = [
       D: "2x > 2y",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "A",
+    jawaban: "C",
   },
   {
     id: 83,
     section: "TIU",
-    soal: "Jika x adalah munculnya jumlah mata dadu berjumlah 9 pada pelemparan dua buah mata dadu bersamaan dan y adalah 25% dari 49 maka ...",
+    soal: "Jika x adalah munculnya jumlah mata dadu berjumlah 9 pada pelemparan dua buah mata dadu bersamaan dan y adalah 25% dari 4/9 maka ...",
     opsi: {
       A: "x < y",
       B: "x = y",
@@ -1091,7 +1091,7 @@ const soalTIU = [
       D: "x = y + 40%",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "A",
+    jawaban: "B",
   },
   {
     id: 84,
@@ -1122,7 +1122,7 @@ const soalTIU = [
   {
     id: 86,
     section: "TIU",
-    soal: "Diketahui a dan b adalah nilai positif dari a = 6 dan b = 3. Jika x = a − b dan y = b maka ...",
+    soal: "Diketahui a dan b adalah nilai positif dari a = √6 dan b = √3. Jika x = √a − √b dan y = √b maka ...",
     opsi: {
       A: "x < y",
       B: "x = y",
@@ -1130,7 +1130,7 @@ const soalTIU = [
       D: "y = 2x",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "B",
+    jawaban: "A",
   },
   {
     id: 87,
@@ -1148,7 +1148,7 @@ const soalTIU = [
   {
     id: 88,
     section: "TIU",
-    soal: "Jika x = 212 + 222 + 232 + ... + 302 dan y = 1 + 2 + 3 + ... + 100 maka ...",
+    soal: "Jika x = 21² + 22² + 23² + ... + 30² dan y = 1² + 2² + 3² + ... + 100² maka ...",
     opsi: {
       A: "x < y",
       B: "x = y",
@@ -1182,7 +1182,7 @@ const soalTIU = [
       D: "y = x + 6",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "C",
+    jawaban: "D",
   },
   {
     id: 91,
@@ -1192,10 +1192,10 @@ const soalTIU = [
       A: "x < y",
       B: "x = y",
       C: "x > y",
-      D: "x = 45y",
+      D: "x = 4/5 y",
       E: "Hubungan x dan y tidak dapat ditentukan",
     },
-    jawaban: "C",
+    jawaban: "A",
   },
   {
     id: 92,
@@ -1299,7 +1299,7 @@ const soalTIU = [
       D: "108 kodi",
       E: "120 kodi",
     },
-    jawaban: "C",
+    jawaban: "D",
   },
   {
     id: 100,
@@ -1315,7 +1315,6 @@ const soalTIU = [
     jawaban: "C",
   },
 ];
-
 
 // --- Gabungkan soal (hanya TIU) ---
 const soalData = [...soalTIU];
@@ -1333,7 +1332,7 @@ const shuffleArray = (array) => {
 // ========================================================================
 // KONFIGURASI
 // ========================================================================
-const DURASI_MENIT = 60;
+const DURASI_MENIT = 110;
 const JUMLAH_TIU = soalTIU.length;
 
 const PASSING_GRADE = { TIU: 70 };
@@ -1455,7 +1454,10 @@ const TIU3 = () => {
 
   useEffect(() => {
     if (isFinished) {
-      localStorage.setItem(STORAGE_KEYS.IS_FINISHED, JSON.stringify(isFinished));
+      localStorage.setItem(
+        STORAGE_KEYS.IS_FINISHED,
+        JSON.stringify(isFinished),
+      );
     }
   }, [isFinished, STORAGE_KEYS]);
 
@@ -1667,7 +1669,10 @@ const TIU3 = () => {
             ))}
           </div>
 
-          <button className="btn btn-selesai" onClick={() => setShowConfirm(true)}>
+          <button
+            className="btn btn-selesai"
+            onClick={() => setShowConfirm(true)}
+          >
             Selesai Try Out
           </button>
         </div>
@@ -1686,10 +1691,19 @@ const TIU3 = () => {
             {currentSoal.gambar &&
               (Array.isArray(currentSoal.gambar) ? (
                 currentSoal.gambar.map((img, index) => (
-                  <img key={index} src={img} alt={`Soal ${currentSoal.id}`} className="gambar-soal" />
+                  <img
+                    key={index}
+                    src={img}
+                    alt={`Soal ${currentSoal.id}`}
+                    className="gambar-soal"
+                  />
                 ))
               ) : (
-                <img src={currentSoal.gambar} alt={`Soal ${currentSoal.id}`} className="gambar-soal" />
+                <img
+                  src={currentSoal.gambar}
+                  alt={`Soal ${currentSoal.id}`}
+                  className="gambar-soal"
+                />
               ))}
           </div>
           <div className="opsi-list">
@@ -1712,11 +1726,19 @@ const TIU3 = () => {
           </div>
 
           <div className="soal-actions">
-            <button className="btn btn-outline" onClick={handlePrev} disabled={currentIndex === 0}>
+            <button
+              className="btn btn-outline"
+              onClick={handlePrev}
+              disabled={currentIndex === 0}
+            >
               ← Sebelumnya
             </button>
 
-            <button className="btn btn-primary" onClick={handleNext} disabled={currentIndex === totalSoal - 1}>
+            <button
+              className="btn btn-primary"
+              onClick={handleNext}
+              disabled={currentIndex === totalSoal - 1}
+            >
               Selanjutnya →
             </button>
           </div>
@@ -1733,7 +1755,10 @@ const TIU3 = () => {
                 ` Masih ada ${totalSoal - jumlahTerjawab} soal yang belum dijawab.`}
             </p>
             <div className="modal-actions">
-              <button className="btn btn-outline" onClick={() => setShowConfirm(false)}>
+              <button
+                className="btn btn-outline"
+                onClick={() => setShowConfirm(false)}
+              >
                 Batal
               </button>
               <button className="btn btn-primary" onClick={handleFinish}>

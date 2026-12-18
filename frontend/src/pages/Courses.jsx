@@ -28,8 +28,8 @@ function Courses() {
   const tryoutData = [
     {
       id: 1,
-      title: "Paket TIU 2",
-      subtitle: "TO BKN TIU 2",
+      title: "Paket TIU 3",
+      subtitle: "TO BKN TIU 3",
       category: "CAT BKN",
       date: "20/12/2026",
       duration: 110,
