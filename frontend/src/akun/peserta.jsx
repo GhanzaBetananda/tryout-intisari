@@ -291,6 +291,31 @@ export default function Peserta() {
       releaseDate: "2026-11-22",
     },
 
+     "TO BKN Paket 11": {
+      file: "/pdf/pembahasan11.pdf",
+      releaseDate: "2026-11-29",
+    },
+
+     "TO BKN Paket 12": {
+      file: "/pdf/pembahasan12.pdf",
+      releaseDate: "2026-12-06",
+    },
+
+    "TIU Paket 1": {
+      file: "/pdf/tiu1.pdf",
+      releaseDate: "2026-12-13",
+    },
+
+    "TIU Paket 2": {
+      file: "/pdf/tiu2.pdf",
+      releaseDate: "2026-12-20",
+    },
+
+    "TIU Paket 3": {
+      file: "/pdf/tiu3.pdf",
+      releaseDate: "2026-12-27",
+    },
+
     "Try Out Basarnas 1": {
       file: "/pdf/basarnas1.pdf",
       releaseDate: "2026-09-20",

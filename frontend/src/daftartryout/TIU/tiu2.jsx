@@ -1540,7 +1540,7 @@ const TIU2 = () => {
 
       const payload = {
         user_id: userId,
-        jenis_tryout: "TIU Paket 1",
+        jenis_tryout: "TIU Paket 2",
         total_nilai: hasil.total,
         durasi: Math.round((DURASI_MENIT * 60 - timeLeft) / 60),
         detail: [
