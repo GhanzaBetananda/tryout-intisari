@@ -80,6 +80,7 @@ const soalTIU = [
   {
     id: 6,
     section: "TIU",
+    gambar: "/tiu4/TIU4.06.png",
     soal: "Harga saham lima perusahaan properti adalah sebagai berikut.\nNama perusahaan | Harga beli (per lembar) | Harga jual (per lembar) | Jumlah saham dimiliki\nA | 4.000 | 5.200 | 400\nB | 2.500 | 4.100 | 350\nC | 4.500 | 6.350 | 250\nD | 10.000 | 11.025 | 540\nE | 18.000 | 17.500 | 650\nBerdasarkan tabel di atas, keuntungan terbesar diperoleh oleh saham perusahaan …",
     opsi: {
       A: "A",
@@ -93,6 +94,7 @@ const soalTIU = [
   {
     id: 7,
     section: "TIU",
+    gambar: "/tiu4/TIU4.07.png",
     soal: "Pada seleksi beasiswa ada 5 siswa (A, B, C, D, dan E) yang telah memenuhi kriteria pemberian beasiswa. Dari 5 orang siswa yang diseleksi, hanya 2 orang yang diberi pembebasan biaya masuk perguruan tinggi X.\nSiswa | Nilai 1 | Nilai 2 | Nilai 3\nA | 70 | 80 | 70\nB | 80 | 75 | 75\nC | 80 | 85 | 90\nD | 80 | 75 | 85\nE | 80 | 90 | 70\nBeasiswa akan diberikan pada siswa yang memiliki rata-rata nilai tertinggi. Apabila ada siswa yang memiliki nilai yang sama maka urutan nilai yang diutamakan adalah nilai 3, nilai 2, dan kemudian nilai 1. Siapakah yang paling mungkin mendapat beasiswa karena menempati peringkat 1 dan 2 berdasarkan kriteria seleksi tersebut?",
     opsi: {
       A: "A dan C",
@@ -114,7 +116,7 @@ const soalTIU = [
       D: "Rp11.500,00",
       E: "Rp12.500,00",
     },
-    jawaban: "A",
+    jawaban: "D",
   },
   {
     id: 9,
@@ -231,7 +233,7 @@ const soalTIU = [
       D: "40%",
       E: "50%",
     },
-    jawaban: "B",
+    jawaban: "D",
   },
   {
     id: 18,
@@ -296,7 +298,7 @@ const soalTIU = [
       D: "Tiga kali",
       E: "Tiga per empat kali",
     },
-    jawaban: "C",
+    jawaban: "D",
   },
   {
     id: 23,
@@ -318,13 +320,13 @@ const soalTIU = [
     gambar: "/tiu4/TIU4.24.png",
     soal: "Jika tiga lingkaran berjari-jari 1 disusun seperti pada gambar di bawah ini maka luas daerah yang diarsir hitam pada gambar di bawah ini adalah ….",
     opsi: {
-      A: "2 − √3",
-      B: "√3 + 2",
+      A: "𝝅/2 − √3",
+      B: "√3 + 𝝅/2",
       C: "π − √3",
-      D: "√3 − 2",
-      E: "2 − 2",
+      D: "√3 − 𝝅/2",
+      E: "2 − 𝝅/2",
     },
-    jawaban: "A",
+    jawaban: "D",
   },
   {
     id: 25,
@@ -467,7 +469,7 @@ const soalTIU = [
       D: "120 kg",
       E: "180 kg",
     },
-    jawaban: "E",
+    jawaban: "C",
   },
   {
     id: 36,
@@ -532,7 +534,7 @@ const soalTIU = [
       D: "48",
       E: "102",
     },
-    jawaban: "E",
+    jawaban: "D",
   },
   {
     id: 41,
@@ -706,7 +708,7 @@ const soalTIU = [
       D: "AC, AB, BC",
       E: "BC, AC, AB",
     },
-    jawaban: "B",
+    jawaban: "E",
   },
   {
     id: 54,
@@ -734,7 +736,7 @@ const soalTIU = [
       D: "92°",
       E: "94°",
     },
-    jawaban: "D",
+    jawaban: "E",
   },
   {
     id: 56,
@@ -748,7 +750,7 @@ const soalTIU = [
       D: "207 cm²",
       E: "248 cm²",
     },
-    jawaban: "C",
+    jawaban: "A",
   },
   {
     id: 57,
@@ -762,7 +764,7 @@ const soalTIU = [
       D: "5 : 4",
       E: "1 : 1",
     },
-    jawaban: "C",
+    jawaban: "E",
   },
   {
     id: 58,
@@ -776,7 +778,7 @@ const soalTIU = [
       D: "17 cm",
       E: "16 cm",
     },
-    jawaban: "D",
+    jawaban: "A",
   },
   {
     id: 59,
@@ -790,7 +792,7 @@ const soalTIU = [
       D: "78",
       E: "119",
     },
-    jawaban: "C",
+    jawaban: "B",
   },
   {
     id: 60,
@@ -804,7 +806,7 @@ const soalTIU = [
       D: "200",
       E: "160",
     },
-    jawaban: "C",
+    jawaban: "A",
   },
   {
     id: 61,
