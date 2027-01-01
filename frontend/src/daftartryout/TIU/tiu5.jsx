@@ -157,7 +157,7 @@ const soalTIU = [
   {
     id: 11,
     section: "TIU",
-    gambar: "/tiu5/TIU5.11.png",
+    gambar: "/tiu5/TIU5.11.jpg",
     soal: "Carilah gambar yang berbeda.",
     opsi: {
       A: "A",
@@ -171,7 +171,7 @@ const soalTIU = [
   {
     id: 12,
     section: "TIU",
-    gambar: "/tiu5/TIU5.12.png",
+    gambar: "/tiu5/TIU5.12.jpg",
     soal: "Carilah gambar yang berbeda.",
     opsi: {
       A: "A",
@@ -185,7 +185,7 @@ const soalTIU = [
   {
     id: 13,
     section: "TIU",
-    gambar: "/tiu5/TIU5.13.png",
+    gambar: "/tiu5/TIU5.13.jpg",
     soal: "Carilah gambar yang berbeda.",
     opsi: {
       A: "A",
@@ -227,7 +227,7 @@ const soalTIU = [
   {
     id: 16,
     section: "TIU",
-    gambar: "/tiu5/TIU5.16.png",
+    gambar: "/tiu5/TIU5.16.jpg",
     soal: "Carilah gambar yang berbeda.",
     opsi: {
       A: "A",
@@ -241,7 +241,7 @@ const soalTIU = [
   {
     id: 17,
     section: "TIU",
-    gambar: "/tiu5/TIU5.17.png",
+    gambar: "/tiu5/TIU5.17.jpg",
     soal: "Carilah gambar yang berbeda.",
     opsi: {
       A: "A",
@@ -255,7 +255,7 @@ const soalTIU = [
   {
     id: 18,
     section: "TIU",
-    gambar: "/tiu5/TIU5.18.png",
+    gambar: "/tiu5/TIU5.18.jpg",
     soal: "Carilah gambar yang berbeda.",
     opsi: {
       A: "A",
@@ -269,7 +269,7 @@ const soalTIU = [
   {
     id: 19,
     section: "TIU",
-    gambar: "/tiu5/TIU5.19.png",
+    gambar: "/tiu5/TIU5.19.jpg",
     soal: "Carilah gambar yang berbeda.",
     opsi: {
       A: "A",
@@ -663,7 +663,7 @@ const soalTIU = [
   {
     id: 47,
     section: "TIU",
-    gambar: "/tiu5/TIU5.47.png",
+    gambar: "/tiu5/TIU5.47.jpg",
     soal: "Carilah gambar selanjutnya pada seri gambar berikut ini.",
     opsi: {
       A: "A",
@@ -733,7 +733,7 @@ const soalTIU = [
   {
     id: 52,
     section: "TIU",
-    gambar: "/tiu5/TIU5.52.png",
+    gambar: "/tiu5/TIU5.52.jpg",
     soal: "Carilah gambar selanjutnya pada seri gambar berikut ini.",
     opsi: {
       A: "A",
@@ -1197,7 +1197,7 @@ const soalTIU = [
   {
     id: 85,
     section: "TIU",
-    gambar: "/tiu5/TIU5.85.png",
+    gambar: "/tiu5/TIU5.85.jpg",
     soal: "Carilah gambar yang sesuai untuk melengkapi irama gambar berikut.",
     opsi: {
       A: "A",
@@ -1253,7 +1253,7 @@ const soalTIU = [
   {
     id: 89,
     section: "TIU",
-    gambar: "/tiu5/TIU5.89.png",
+    gambar: "/tiu5/TIU5.89.jpg",
     soal: "Carilah gambar yang sesuai untuk melengkapi irama gambar berikut.",
     opsi: {
       A: "A",
@@ -1281,7 +1281,7 @@ const soalTIU = [
   {
     id: 91,
     section: "TIU",
-    gambar: "/tiu5/TIU5.91.png",
+    gambar: "/tiu5/TIU5.91.jpg",
     soal: "Carilah gambar yang sesuai untuk melengkapi irama gambar berikut.",
     opsi: {
       A: "A",
@@ -1364,7 +1364,7 @@ const soalTIU = [
   {
     id: 97,
     section: "TIU",
-    gambar: "/tiu5/TIU5.97.png",
+    gambar: "/tiu5/TIU5.97.jpg",
     soal: "Carilah jaring-jaring kubus yang sesuai.",
     opsi: {
       A: "A",
@@ -1378,7 +1378,7 @@ const soalTIU = [
   {
     id: 98,
     section: "TIU",
-    gambar: "/tiu5/TIU5.98.png",
+    gambar: "/tiu5/TIU5.98.jpg",
     soal: "Carilah jaring-jaring kubus yang sesuai.",
     opsi: {
       A: "A",
@@ -1392,7 +1392,7 @@ const soalTIU = [
   {
     id: 99,
     section: "TIU",
-    gambar: "/tiu5/TIU5.99.png",
+    gambar: "/tiu5/TIU5.99.jpg",
     soal: "Carilah jaring-jaring kubus yang sesuai.",
     opsi: {
       A: "A",
@@ -1406,7 +1406,7 @@ const soalTIU = [
   {
     id: 100,
     section: "TIU",
-    gambar: "/tiu5/TIU5.100.png",
+    gambar: "/tiu5/TIU5.100.jpg",
     soal: "Carilah jaring-jaring kubus yang sesuai.",
     opsi: {
       A: "A",
@@ -1416,20 +1416,6 @@ const soalTIU = [
       E: "E",
     },
     jawaban: "B",
-  },
-  {
-    id: 101,
-    section: "TIU",
-    gambar: "/tiu5/TIU5.101.png",
-    soal: "Carilah jaring-jaring kubus yang sesuai.",
-    opsi: {
-      A: "A",
-      B: "B",
-      C: "C",
-      D: "D",
-      E: "E",
-    },
-    jawaban: "E",
   },
 ];
 
