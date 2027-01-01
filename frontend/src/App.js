@@ -36,6 +36,7 @@ import TIU from "./daftartryout/TIU/tiu1";
 import TIU2 from "./daftartryout/TIU/tiu2";
 import TIU3 from "./daftartryout/TIU/tiu3";
 import TIU4 from "./daftartryout/TIU/tiu4";
+import TIU5 from "./daftartryout/TIU/tiu5";
 import Admin from "./akun/admin";
 import Peserta from "./akun/peserta";
 import TWK from "./daftartryout/TWK/twk";
@@ -140,6 +141,7 @@ function AppContent({ isLoggedIn, setIsLoggedIn }) {
     "/tiu2",
     "/tiu3",
     "/tiu4",
+    "/tiu5",
     "/TIU",
     "/TWK",
     "/TKP",
@@ -261,6 +263,10 @@ function AppContent({ isLoggedIn, setIsLoggedIn }) {
         <Route
           path="/tiu3"
           element={isLoggedIn ? <TIU3 /> : <Navigate to="/login" replace />}
+        />
+        <Route
+          path="/tiu5"
+          element={isLoggedIn ? <TIU5 /> : <Navigate to="/login" replace />}
         />
         <Route
           path="/tiu4"
